@@ -8,6 +8,7 @@ API REST desenvolvida com Java e Spring Boot para gerenciamento de tarefas.
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-green?style=for-the-badge&logo=spring)
 ![H2](https://img.shields.io/badge/H2-Database-blue?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-Build-red?style=for-the-badge)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 - Java 17
 - Spring Boot 3.5.12
@@ -87,3 +88,9 @@ api-tarefas/
 ## 👨‍💻 Autor
 
 Feito por [Junio Gianelli](https://github.com/juslli)
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.

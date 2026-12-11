@@ -47,7 +47,13 @@ cd api-tarefas
 
 A API estará disponível em `http://localhost:8080`.
 
-O console do banco H2 fica em `http://localhost:8080/h2-console` (JDBC URL `jdbc:h2:mem:tarefasdb`, usuário `sa`, sem senha). O banco é em memória e é recriado a cada inicialização.
+O banco é em memória e é recriado a cada inicialização. O console do banco H2 vem **desabilitado por padrão**; para ligar só no seu computador, rode com o profile `dev`:
+
+```bash
+SPRING_PROFILES_ACTIVE=dev ./mvnw spring-boot:run
+```
+
+Aí o console fica em `http://localhost:8080/h2-console` (JDBC URL `jdbc:h2:mem:tarefasdb`, usuário `sa`, sem senha).
 
 ## 📋 Exemplo de uso
 
@@ -84,6 +90,13 @@ api-tarefas/
     ├── repository/     # Acesso ao banco
     └── service/        # Regras de negócio
 ```
+
+## 🔒 Segurança
+
+- **O banco (H2) é local e em memória**: ele só existe dentro da aplicação, na sua máquina, e some quando ela para. Ele **não está na internet** e ninguém de fora consegue acessar.
+- **O console do H2 vem desligado** por padrão. Só liga com o profile `dev`, na sua máquina.
+- **Nenhuma senha real está commitada neste repositório.** O projeto nem usa senha: o banco H2 local usa usuário `sa` sem senha, só na sua máquina.
+- Nunca commite arquivos `.env` nem cole senhas em código, README ou issues.
 
 ## 👨‍💻 Autor
 
